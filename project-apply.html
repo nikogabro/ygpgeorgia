@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Youth for Global Progress | Project Application</title>
+  <!-- Preconnect to external font origins (Optimization) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Asynchronous non-render-blocking stylesheet loading -->
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fa-solid fa-earth-europe logo-icon"></i>
+        <span>Youth for <strong>Global Progress</strong></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section form-wrapper">
+      <div class="section-title">
+        <h2>Erasmus+ Participant Application Form</h2>
+        <p>Please complete all fields accurately. Participant selection is based on motivation and alignment with project goals.</p>
+      </div>
+
+      <form name="erasmus-project-application" method="POST" data-netlify="true" id="projectForm" class="modern-form">
+        <input type="hidden" name="form-name" value="erasmus-project-application" />
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="applicantName">Full Name (as in Passport) *</label>
+            <input type="text" id="applicantName" name="fullName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="applicantEmail">Email Address *</label>
+            <input type="email" id="applicantEmail" name="email" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+995 ..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" min="13" max="99" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="projectTitle">Project Applied For *</label>
+          <input type="text" id="projectTitle" name="projectTitle" value="Youth Exchange - Digital Leadership" readonly />
+        </div>
+
+        <div class="form-group">
+          <label for="motivation">Motivation Letter & Experience *</label>
+          <textarea id="motivation" name="motivation" rows="5" placeholder="Explain why you want to join this project..." required></textarea>
+        </div>
+
+        <div class="form-checkbox">
+          <input type="checkbox" id="gdprCheck" name="gdpr" required />
+          <label for="gdprCheck">I consent to Youth for Global Progress processing my personal data solely for Erasmus+ selection purposes (GDPR compliant).</label>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Youth for Global Progress. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
