@@ -69,10 +69,12 @@
         <li><a href="about.html">ჩვენს შესახებ</a></li>
         <li><a href="index.html#projects">პროექტები</a></li>
         <li><a href="past-projects.html">წარსული პროექტები</a></li>
+        <li><a href="partners.html">პარტნიორებისთვის</a></li>
+        <li><a href="resources.html">გზამკვლევები</a></li>
         <li><a href="contact.html" class="active">კონტაქტი</a></li>
         <li><a href="#" class="openDonationBtn btn-donate-nav">მხარდაჭერა ❤️</a></li>
         <li>
-          <a href="en/index.html" class="lang-switch" title="Switch to English">
+          <a href="en/contact.html" class="lang-switch" title="Switch to English">
             <img src="https://flagcdn.com/w40/gb.png" alt="English Flag" class="flag-icon" width="20" height="15" loading="lazy" /> EN
           </a>
         </li>
@@ -82,7 +84,7 @@
 
   <main class="container">
     <div class="section-title">
-      <h2>დაგვიკავშირდით YGP Georgia-ს</h2>
+      <h1 class="page-title">დაუკავშირდით YGP Georgia-ს</h1>
       <p>გაქვთ შეკითხვები პარტნიორობის, მასპინძლობის ან მომავალი Erasmus+ გაცვლების შესახებ? მოგვწერეთ პირდაპირ.</p>
     </div>
 
@@ -92,7 +94,7 @@
     </div>
 
     <div class="form-wrapper">
-      <form name="contact-ka" method="POST" data-netlify="true" class="modern-form">
+      <form name="contact-ka" method="POST" data-netlify="true" class="modern-form" data-ajax-form="true" data-form-type="contact" data-success-message="გმადლობთ. თქვენი შეტყობინება მიღებულია." data-error-message="ფორმის გაგზავნა ვერ მოხერხდა. სცადეთ ხელახლა ან მოგვწერეთ ელფოსტაზე.">
         <input type="hidden" name="form-name" value="contact-ka" />
         <div class="form-row">
           <div class="form-group">
@@ -108,7 +110,8 @@
           <label for="contactMessage">შეტყობინება *</label>
           <textarea id="contactMessage" name="message" rows="5" required style="width:100%; padding:0.8rem; border-radius:8px; border:1px solid #e2e8f0; background:#f8fafc;" placeholder="დაწერეთ თქვენი შეტყობინება..."></textarea>
         </div>
-        <button type="submit" class="btn-submit">შეტყობინების გაგზავნა</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <div class="form-checkbox"><input type="checkbox" id="privacyAcknowledgement" name="privacyAcknowledgement" value="accepted" required/><label for="privacyAcknowledgement">გავეცანი <a href="privacy.html">კონფიდენციალურობის შეტყობინებას</a> და მესმის, რომ მონაცემები გამოიყენება პასუხის გასაცემად.</label></div><button type="submit" class="btn-submit">შეტყობინების გაგზავნა</button>
       </form>
     </div>
   </main>
@@ -162,6 +165,7 @@
       <a href="https://www.instagram.com/youth_for_global_progress/" target="_blank" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
       <a href="https://www.linkedin.com/company/youth-for-global-progress" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
     </div>
+<nav class="footer-resource-links"><a href="partners.html">პარტნიორებისთვის</a><a href="resources.html">გზამკვლევები</a><a href="privacy.html">კონფიდენციალურობა</a><a href="contact.html">კონტაქტი</a></nav>
     <p>&copy; 2026 YGP Georgia (ახალგაზრდები მსოფლიო პროგრესისთვის). ყველა უფლება დაცულია.</p>
   </footer>
 

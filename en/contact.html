@@ -70,6 +70,8 @@
         <li><a href="about.html">About Us</a></li>
         <li><a href="index.html#projects">Projects</a></li>
         <li><a href="past-projects.html">Past Projects</a></li>
+        <li><a href="partners.html">For Partners</a></li>
+        <li><a href="resources.html">Guides</a></li>
         <li><a href="contact.html" class="active">Contact</a></li>
         <li><a href="#" class="openDonationBtn btn-donate-nav">Support Us ❤️</a></li>
         <li>
@@ -83,7 +85,7 @@
 
   <main class="container">
     <div class="section-title">
-      <h2>Contact YGP Georgia</h2>
+      <h1 class="page-title">Contact YGP Georgia</h1>
       <p>Have questions regarding partnerships, hosting, or future exchanges? Send us a message directly.</p>
     </div>
 
@@ -93,7 +95,7 @@
     </div>
 
     <div class="form-wrapper">
-      <form name="contact-en" method="POST" data-netlify="true" class="modern-form">
+      <form name="contact-en" method="POST" data-netlify="true" class="modern-form" data-ajax-form="true" data-form-type="contact" data-success-message="Thank you. Your message has been received." data-error-message="We could not submit the form. Please try again or email us directly.">
         <input type="hidden" name="form-name" value="contact-en" />
         <div class="form-row">
           <div class="form-group">
@@ -109,7 +111,8 @@
           <label for="contactMessage">Message *</label>
           <textarea id="contactMessage" name="message" rows="5" required style="width:100%; padding:0.8rem; border-radius:8px; border:1px solid #e2e8f0; background:#f8fafc;" placeholder="Write your message here..."></textarea>
         </div>
-        <button type="submit" class="btn-submit">Send Message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <div class="form-checkbox"><input type="checkbox" id="privacyAcknowledgement" name="privacyAcknowledgement" value="accepted" required/><label for="privacyAcknowledgement">I have read the <a href="privacy.html">privacy notice</a> and understand that my details will be used to reply to this enquiry.</label></div><button type="submit" class="btn-submit">Send Message</button>
       </form>
     </div>
   </main>
@@ -163,6 +166,7 @@
       <a href="https://www.instagram.com/youth_for_global_progress/" target="_blank" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
       <a href="https://www.linkedin.com/company/youth-for-global-progress" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
     </div>
+<nav class="footer-resource-links"><a href="../partners.html">For Partners</a><a href="../resources.html">Guides</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></nav>
     <p>&copy; 2026 YGP Georgia (Youth for Global Progress). All rights reserved.</p>
   </footer>
 

@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,15 +13,31 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/about.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/about.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ygpgeorgia.netlify.app/contact.html</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/contact.html"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -29,7 +45,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/contact.html"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -37,7 +53,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/past-projects.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/past-projects.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/past-projects.html"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -45,23 +61,103 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/past-projects.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/past-projects.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/past-projects.html"/>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ygpgeorgia.netlify.app/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/about.html"/>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ygpgeorgia.netlify.app/en/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/about.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/about.html"/>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://ygpgeorgia.netlify.app/partners.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/partners.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/partners.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/partners.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/resources.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/resources.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/resources.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/resources.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/privacy.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/privacy.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/guides/apply.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/apply.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/guides/apply.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/apply.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/apply.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/guides/prepare.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/prepare.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/prepare.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/prepare.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/guides/prepare.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/prepare.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/prepare.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/prepare.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/guides/partnering.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/partnering.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/partnering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/partnering.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ygpgeorgia.netlify.app/en/guides/partnering.html</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ygpgeorgia.netlify.app/guides/partnering.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ygpgeorgia.netlify.app/en/guides/partnering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ygpgeorgia.netlify.app/guides/partnering.html"/>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
